@@ -1,6 +1,6 @@
 window.SPLASH_CONFIG = window.SPLASH_CONFIG || {
   wisp: {
-    default: "wss://wisp.rhw.one/wisp/",
+    default: "wss://wisp.adonis.best/wisp/",
     allowInject: true,
   },
   head: {
