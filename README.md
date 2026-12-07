@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> SPLASHv2 is out at [SPLASH.best](https://splash.best), but this remains up at [classic.splash.best](https://classic.splash.best/). SPLASHv1 is no longer actively updated. Thank you guys!
+
 <p align="center">
   <img src="logo.svg" alt="SPLASH logo" width="220">
 </p>
